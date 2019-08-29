@@ -6,6 +6,8 @@ Data Structures and Algorithms by Karumanchi - https://drive.google.com/open?id=
 
 Designing Data Intensive Applications - https://drive.google.com/open?id=1Difx8TAmRq7hNlv-K-Ah2neMmaWFTiUJ
 
+Head First Design Patterns - https://drive.google.com/open?id=1wUKT80OsTAntZH8rE4Er4hqzEc-96-BY
+
 **REFERENCE BOOKS :**
 
 Introduction to Algorithms by "CLRS" - https://drive.google.com/open?id=1sEsktUr2I0kys7vjq_xfyaEp7dCMkPoK
