@@ -5,3 +5,6 @@ Clean code by "Uncle Bob" - https://drive.google.com/open?id=19vIBsmBmJo4ZMW_Sgk
 Data Structures and Algorithms by Karumanchi - https://drive.google.com/open?id=1OT_p1wlTxeqzsUDHC3-Gj8WSK9qHTFT2
 
 Designing Data Intensive Applications - https://drive.google.com/open?id=1Difx8TAmRq7hNlv-K-Ah2neMmaWFTiUJ
+
+REFERENCE BOOKS : 
+Introduction to Algorithms by "CLRS" - https://drive.google.com/open?id=1sEsktUr2I0kys7vjq_xfyaEp7dCMkPoK
